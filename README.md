@@ -8,4 +8,5 @@ Allure report
 
 Steps
 
-![Uploading image.png…]()
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/19998ca7-947b-4a27-8764-b8d47054320a" />
+
