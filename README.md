@@ -4,7 +4,7 @@
 
 Allure report
 
-<img width="1919" height="1198" alt="image" src="https://github.com/user-attachments/assets/695e0952-725b-4b1e-b619-86d218361547" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/fe5c6fd8-04f2-4ccb-b24a-d4fd0a05365b" />
 
 Steps
 
